@@ -1,0 +1,101 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+/* HEADER */
+ .header {
+  width: 100%;
+  background: #e11d48;   /* SAME color */
+  color: black;
+  padding: 15px 0;
+  font-size: 26px;
+  font-weight: bold;
+  text-align: center;    /* 👈 center text */
+  position: fixed;       /* 👈 top fix */
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+
+
+/* CENTER CONTAINER */
+ .container {
+  padding: 20px;
+  margin-top: 80px;   /* 👈 header space */
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+
+/* TODO BOX */
+.todo-box {
+  background: #020617;
+  width: 350px;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 0 20px rgba(225, 29, 72, 0.4);
+}
+
+/* INPUT */
+.input-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.input-box button {
+  background: #e11d48;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* TASK LIST */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background: #020617;
+  border: 1px solid #1e293b;
+  margin-bottom: 8px;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li span {
+  cursor: pointer;
+}
+
+li.done span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+li button {
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
